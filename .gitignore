@@ -8,9 +8,9 @@ db.sqlite3
 
 # Env & secrets
 .env
-*.env
 .env.*
-
+# keep template visible
+!.env.example
 # IDE
 .vscode/
 .idea/
